@@ -1,0 +1,37 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: Inter;
+  src: url("/assets/inter.woff2") format("woff2");
+  font-weight: 100 900;
+  font-display: swap;
+}
+
+body {
+  background: #f1edfa;
+  color: #0d103e;
+  font-family: Inter, Arial, sans-serif;
+  line-height: normal;
+}
+
+:focus-visible {
+  outline: 3px solid #fe59ff;
+  outline-offset: 3px;
+}
+
+.hero {
+  padding: 1cqw 4cqw 3cqw;
+  background-color: #0b1048;
+  background-image: linear-gradient(to bottom, transparent 43%, #0b104855 65%, #0b1048 90%), url("/assets/hk-sunset.webp");
+  background-size: 100% 100%, 100% auto;
+  background-position: center, center -3cqw;
+  background-repeat: no-repeat;
+}
+
+.intro {
+  font-size: max(.875rem, 3.95cqw);
+}
+
+.features {
+  background: radial-gradient(circle at 96% 52%, #28206e 0 32%, transparent 32.4%), linear-gradient(115deg, #b539ff, #5124a8 52%, #242064);
+}
