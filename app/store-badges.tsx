@@ -14,7 +14,7 @@ type Store = {
 const stores: readonly Store[] = [
   {
     name: "Google Play",
-    url: "",
+    url: "https://play.google.com/store/apps/details?id=com.payso.ofw",
     badge: "/assets/play-badge.webp",
     badgeText: "Get it on Google Play",
   },
