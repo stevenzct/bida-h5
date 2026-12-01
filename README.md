@@ -51,6 +51,7 @@ npm run start
 │   ├── layout.tsx          # Document language, metadata, theme color, and global CSS
 │   ├── page.tsx            # Home route, hero, feature list, and footer
 │   ├── store-badges.tsx    # Store configuration, download badges, and native dialog
+│   ├── icon.png            # Square BIDA mark used as the browser tab icon
 │   └── globals.css         # Tailwind import, local font, focus styles, and campaign gradients
 ├── public/
 │   └── assets/            # Campaign WebP images, Inter WOFF2, and the font license
